@@ -1,29 +1,30 @@
 # The onkan CLI, released at github.com/kanfyi/kan-publish-action. Each
 # sha256 is the line for that file in the release's checksums.txt, which the
-# action repo pins at the same tag. Edits happen in this file only.
+# action repo pins at the same tag. Written by kanfyi-web's
+# scripts/release-onkan.sh; edit it there.
 class Onkan < Formula
   desc "Publish a folder of static files to a kan.fyi site, and preview it locally"
   homepage "https://docs.kan.fyi/agents/onkan-cli/"
 
   on_macos do
     on_arm do
-      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.7.0/onkan-darwin-arm64"
-      sha256 "70ccefbdf6f8e6cf75af98582cc595234d2b5ab947c58f12326f332095e6ff23"
+      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.8.0/onkan-darwin-arm64"
+      sha256 "259e01765d962a8f70daa96a77ba38820405f10f6b9ea30f1060ef9b41891075"
     end
     on_intel do
-      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.7.0/onkan-darwin-amd64"
-      sha256 "bcf0f687f7e572f14236b2f3ff7a557a6c5bdaffd252eb03375ad9f74cc17f80"
+      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.8.0/onkan-darwin-amd64"
+      sha256 "b3653ddefabdfec9eb5f0674a8eae5119bb9977b1ec03bb457e9beff099b03aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.7.0/onkan-linux-arm64"
-      sha256 "fde5be3626662a22c1f953e43204bcb4dca15114d4cee10d6807272ec731c94c"
+      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.8.0/onkan-linux-arm64"
+      sha256 "11da437a749c31532d0c6b2f4141b8e11a1b55ecf86ef192049ce601db10aad1"
     end
     on_intel do
-      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.7.0/onkan-linux-amd64"
-      sha256 "7c6fa05c74d2504da4356f2477cb8d26602ae4aade047708200873654e54778a"
+      url "https://github.com/kanfyi/kan-publish-action/releases/download/v0.8.0/onkan-linux-amd64"
+      sha256 "618603ba91dbef401604517d3b225e08ff72bad5737a01a3cfa900fab1cb525f"
     end
   end
 
